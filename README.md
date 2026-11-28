@@ -39,7 +39,7 @@ No necesitas saber hacer charts ni usar un editor: agregas la canción, revisas 
 
 ## Descarga e instalación
 
-1. Ve a **[Releases](../../releases/latest)** y descarga **`Clone Sound.exe`**.
+1. Ve a **[Releases](../../releases/latest)** y descarga **`CloneSound.exe`**.
 2. Ábrelo con doble clic. Es **portable**: no se instala, puedes guardarlo en cualquier carpeta o pendrive.
 
 > **Aviso de Windows:** como el programa no tiene firma digital (un certificado de pago), la primera vez Windows puede mostrar *«Windows protegió tu PC»*. Pulsa **Más información → Ejecutar de todas formas**.
