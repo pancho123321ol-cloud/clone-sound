@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/pancho123321ol-cloud/clone-sound?label=descargar&style=for-the-badge" alt="Descargar"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/RYUuu420/clone-sound?label=descargar&style=for-the-badge" alt="Descargar"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=for-the-badge&logo=windows" alt="Windows">
   <img src="https://img.shields.io/badge/licencia-MIT-green?style=for-the-badge" alt="Licencia MIT">
 </p>
