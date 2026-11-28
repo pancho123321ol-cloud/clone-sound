@@ -1,0 +1,32 @@
+CLONE SOUND - Generador automatico de charts para Clone Hero
+=============================================================
+
+LA APP
+  dist\Clone Sound.exe   <- este es el programa. Es portable: no se instala,
+                            basta con hacerle doble clic. Puedes copiarlo a
+                            cualquier carpeta, a un pendrive o compartirlo.
+
+  La primera vez que alguien lo abra despues de descargarlo, Windows puede
+  mostrar "Windows protegio tu PC" (porque el programa no esta firmado).
+  Pulsar "Mas informacion" -> "Ejecutar de todas formas".
+
+COMO USARLA
+  1. Arriba a la derecha: "Cambiar carpeta" y elegir la carpeta de canciones
+     de Clone Hero. Se recuerda para la proxima vez.
+  2. Agregar canciones (MP3/OGG/WAV/FLAC/M4A) o carpetas de canciones,
+     con los botones o arrastrandolas a la ventana.
+  3. La app analiza la cancion y crea guitarra, bajo y bateria en
+     Experto, Dificil, Medio y Facil.
+  4. Revisar en la vista previa ("Oir notas detectadas") y ajustar si se quiere.
+  5. "Guardar en Clone Hero" y luego en el juego: Ajustes -> Escanear canciones.
+
+PARA PROGRAMADORES (volver a generar el .exe)
+  npm install
+  npm start        prueba la app sin empaquetar
+  npm run dist     crea dist\Clone Sound.exe
+
+  main.js / preload.js   programa de escritorio (Electron)
+  app\index.html         interfaz
+  app\analyzer.js        analisis de audio (tempo, notas, bateria)
+  app\chart.js           generacion del notes.chart y song.ini
+  build\icon.png         icono

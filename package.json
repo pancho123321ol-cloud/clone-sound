@@ -1,0 +1,51 @@
+{
+  "name": "clone-sound",
+  "productName": "Clone Sound",
+  "version": "1.0.0",
+  "description": "Generador automático de charts para Clone Hero",
+  "main": "main.js",
+  "author": "Ryu09",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable --x64"
+  },
+  "build": {
+    "appId": "com.clonesound.app",
+    "productName": "Clone Sound",
+    "files": [
+      "main.js",
+      "preload.js",
+      "app/**/*",
+      "build/icon.png"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "portable",
+      "icon": "build/icon.png"
+    },
+    "portable": {
+      "artifactName": "Clone Sound.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/pancho123321ol-cloud/clone-sound",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pancho123321ol-cloud/clone-sound.git"
+  },
+  "keywords": [
+    "clone-hero",
+    "chart",
+    "rhythm-game",
+    "music",
+    "auto-charter",
+    "electron"
+  ]
+}
